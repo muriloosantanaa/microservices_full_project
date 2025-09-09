@@ -1,0 +1,19 @@
+spring:
+  application:
+    name: storefront
+  datasource:
+    url: jdbc:postgresql://localhost:5434/storefront
+    username: postgres
+    password: postgres
+  jpa:
+    hibernate:
+      ddl-auto: update
+
+rabbitmq:
+  host: localhost
+  port: 5672
+  username: guest
+  password: guest
+
+server:
+  port: 8080
